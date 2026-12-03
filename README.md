@@ -18,9 +18,10 @@ New research is posted one topic at a time. Each post has its own folder with th
 | 7 | [Turtle-style pyramiding 2016–2026: adding to winners didn't save the trend](strategies/trend-pyramid/) | Strategy research (failed) | MT5 |
 | 8 | [MAP Levels: a free round-number price map](indicators/map-levels/) | Free indicator | TradingView |
 | 9 | [MAP Trend Rider: trend following on round-number levels, 2005–2026](strategies/map-trend-rider/) | Strategy research (failed) | MT5 + TradingView |
+| 10 | [Turn-of-the-month + IBS on an index basket](strategies/index-system/) | Strategy research (weak) | MT5 |
 
 ## Coming next
-- Turn-of-the-month + IBS on an index basket
+- Forex: 5 strategies × 5 sessions — why New York broke
 - …and more from our research log
 
 ## About
