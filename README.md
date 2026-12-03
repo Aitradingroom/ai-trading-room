@@ -21,7 +21,7 @@ New research is posted one topic at a time. Each post has its own folder with th
 | 10 | [Turn-of-the-month + IBS on an index basket](strategies/index-system/) | Strategy research (weak) | MT5 |
 
 ## Coming next
-- Forex: 5 strategies × 5 sessions — why New York broke
+- New York opening range breakout on US500 + NAS100
 - …and more from our research log
 
 ## About
