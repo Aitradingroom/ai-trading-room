@@ -19,9 +19,10 @@ New research is posted one topic at a time. Each post has its own folder with th
 | 8 | [MAP Levels: a free round-number price map](indicators/map-levels/) | Free indicator | TradingView |
 | 9 | [MAP Trend Rider: trend following on round-number levels, 2005–2026](strategies/map-trend-rider/) | Strategy research (failed) | MT5 + TradingView |
 | 10 | [Turn-of-the-month + IBS on an index basket](strategies/index-system/) | Strategy research (weak) | MT5 |
+| 11 | [New York opening range breakout on US500 + NAS100: our best result so far](strategies/orb-ny-indices/) | Strategy research (results only, robot) | MT5 |
 
 ## Coming next
-- New York opening range breakout on US500 + NAS100
+- 5 strategies × 5 sessions: why the New York breakout broke on forex
 - …and more from our research log
 
 ## About
