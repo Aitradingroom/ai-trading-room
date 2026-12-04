@@ -1,0 +1,13 @@
+"Never use a stop loss" — we tested it. 🛑
+
+Same opening-range trades, same entries, backtested Jan 2021 – Nov 2026, once with a stop loss and once without:
+• Profit: no better without the stop
+• Max drawdown: rose from about 10% to about 17%
+
+That's why every trade in our robot AITR Steady v1.20 has a stop, with risk cut automatically when the account is 4% and 7% below its peak (backtest max drawdown 7.76%). Chart lines in the reel are illustrations.
+
+DM us ROBOT for access.
+
+Backtest results. Past performance does not guarantee future results. Not financial advice.
+
+#stoploss #riskmanagement #algotrading #tradingrobot #mt5 #expertadvisor #daytrading #forextrading #tradingtips #backtesting

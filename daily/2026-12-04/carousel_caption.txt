@@ -1,0 +1,18 @@
++$211,368 on a $25,000 start. Max drawdown 7.76%. This is the backtest of our main robot. 👇
+
+AITR Steady v1.20 is our MT5 robot for personal accounts. Strategy Tester backtest, Jan 2021 – Nov 2026:
+
+• How it trades: London + New York opening-range breakout on indices & FX, plus a gold Asian-range breakout. Flat by end of day.
+• Risk: 0.25% per opening-range trade, 0.8% on gold, 10% cap on total open risk, news filter
+• Drawdown brakes: risk is halved at −4% from the equity peak and quartered at −7%
+• Every trade has a stop loss. No martingale, no grid.
+• Monte Carlo simulation of its trades: median 12-month return about 40%, worst 5% of years about +14%, 95th-percentile monthly drawdown about 6.5%
+• What we tested and threw out: breakeven stops, reversing at the stop, mid-box entries, adding US30, higher risk (0.30% made less profit with more drawdown)
+
+Caveat: these are backtests and simulations, not live results. Losing months happen, and live results depend on your broker, slippage and market conditions.
+
+Want it on your MT5? DM us ROBOT for access.
+
+Backtest results. Past performance does not guarantee future results. Not financial advice.
+
+#algotrading #tradingrobot #mt5 #expertadvisor #forextrading #daytrading #openingrangebreakout #riskmanagement #nas100 #xauusd

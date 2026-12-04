@@ -12,3 +12,6 @@ Topics already used on Instagram, by date and format. Never repeat a topic in th
 | 2026-11-27 | Carousel | Prop Guardian challenge sim: 68% pass / ~30% fail, 5 guards, funded-mode stats — style: dark trading terminal | product brief (backtest) |
 | 2026-11-27 | Reel | ORB Steady vs ORB Growth: $175.5k vs $383k, DD 8.3% vs 28.8% — style: bold kinetic typography (yellow/black) | product brief (backtest) |
 | 2026-11-27 | Story | Poll "Ever failed a prop challenge?" + 68% proof frame + share/DM ROBOT — style: terminal | product brief (backtest) |
+| 2026-12-04 | Carousel | AITR Steady v1.20 robot intro: +$211,368 / DD 7.76%, rules, Monte Carlo, rejected ideas — style: TradeIQ dark explainer, cyan accent | product brief (backtest) |
+| 2026-12-04 | Reel | "Never use a stop loss" test: no extra profit, DD ~10% → ~17% → robot stops on every trade — style: TradeIQ explainer + soft music/SFX | research brief (backtest) |
+| 2026-12-04 | Story | Poll "Do you always use a stop loss?" + DD bars proof + post live / DM ROBOT | research brief (backtest) |
