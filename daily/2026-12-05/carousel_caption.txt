@@ -1,0 +1,17 @@
+We backtested 6 viral trading "edges". Almost none survived. 🧪
+
+Every result below is an MT5 Strategy Tester backtest, 2021–2026:
+• VWAP + moving-average combos: 108 variants on NAS100/US500/GER40/XAUUSD, none profitable in both halves (best profit factor 1.01)
+• "15-min range close, 10-point target" (claimed 81% win, +594%): 1,464 trades, 68% win, profit factor 1.03, losing in 2024–26
+• Overnight hold: profit factor 1.01, broker swap (−$7,730) ate the whole edge
+• Larry Williams "Oops" gap: long side lost (profit factor 0.87)
+• Turn-of-month: real in both halves, but small (PF 1.38, +$4,647 in 6 years)
+
+Our robot AITR Steady v1.20 is built only from what survived: London + New York opening-range breakout and the gold Asian-range breakout, with a stop on every trade.
+Backtest Jan 2021 – Nov 2026, $25,000 start: +$211,368 net profit, max drawdown 7.76%. It still has losing days and losing weeks.
+
+DM us ROBOT for access and the full backtest report.
+
+Backtest results. Past performance does not guarantee future results. Not financial advice.
+
+#algotrading #tradingrobot #mt5 #expertadvisor #backtesting #forextrading #daytrading #nasdaq100 #xauusd #tradingstrategy

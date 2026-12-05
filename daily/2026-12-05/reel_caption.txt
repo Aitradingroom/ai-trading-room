@@ -1,0 +1,15 @@
+How AITR Prop Guardian protects a prop-firm challenge 🛡️
+
+• Daily loss guard 2.5%: it stops trading for the day
+• Max loss guard 5.5% + open risk capped at 3%
+• Profit target hit: it stops on its own
+• Challenge simulation (1-step, 10% target, rolling start dates, slippage included): about 68% passed, about 30% failed, median 29 trading days
+• Funded-mode backtest 2021–2026: +$54,955, max drawdown 6.8%, 54 of 71 months positive, worst month −3.0%
+
+About 30% still failed. No robot can promise you a pass. Prop firms' rules differ, so check yours.
+
+DM us ROBOT for access.
+
+Backtest/simulation results. Past performance does not guarantee future results. Not financial advice.
+
+#propfirm #fundedtrader #propchallenge #algotrading #tradingrobot #mt5 #expertadvisor #riskmanagement #forextrading #daytrading

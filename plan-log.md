@@ -15,3 +15,6 @@ Topics already used on Instagram, by date and format. Never repeat a topic in th
 | 2026-12-04 | Carousel | AITR Steady v1.20 robot intro: +$211,368 / DD 7.76%, rules, Monte Carlo, rejected ideas — style: TradeIQ dark explainer, cyan accent | product brief (backtest) |
 | 2026-12-04 | Reel | "Never use a stop loss" test: no extra profit, DD ~10% → ~17% → robot stops on every trade — style: TradeIQ explainer + soft music/SFX | research brief (backtest) |
 | 2026-12-04 | Story | Poll "Do you always use a stop loss?" + DD bars proof + post live / DM ROBOT | research brief (backtest) |
+| 2026-12-05 | Carousel | 6 viral edges backtested scorecard (VWAP+MA 108→0, 81%-win scalp PF 1.03, overnight swap, Oops gap, no-stop, turn-of-month) → only survivors in AITR Steady — style: TradeIQ dark explainer, violet accent | research brief (backtest) |
+| 2026-12-05 | Reel | Prop Guardian explainer: 3 guard rules + honest 68%/30% challenge sim + funded backtest — style: TradeIQ explainer + soft music/SFX | product brief (backtest/simulation) |
+| 2026-12-05 | Story | Poll "6 viral edges — how many survived?" + 108→0 scorecard proof + post live / DM ROBOT | research brief (backtest) |
