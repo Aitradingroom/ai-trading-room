@@ -21,9 +21,10 @@ New research is posted one topic at a time. Each post has its own folder with th
 | 10 | [Turn-of-the-month + IBS on an index basket](strategies/index-system/) | Strategy research (weak) | MT5 |
 | 11 | [New York opening range breakout on US500 + NAS100: our best result so far](strategies/orb-ny-indices/) | Strategy research (results only, robot) | MT5 |
 | 12 | [5 strategies × 5 sessions: why the New York breakout broke on forex](strategies/session-lab-fx/) | Strategy research (results only, robot) | MT5 |
+| 13 | [London opening range breakout: EURUSD, GBPUSD, DAX and the JPY crosses](strategies/london-orb/) | Strategy research (results only, robot) | MT5 |
 
 ## Coming next
-- London ORB: EURUSD, GBPUSD, DAX and the JPY crosses
+- One account, five markets: London + New York ORB together, risk 0.5–2%
 - …and more from our research log
 
 ## About
