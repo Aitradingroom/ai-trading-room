@@ -1,0 +1,16 @@
+What can a trading robot REALISTICALLY make? Here are our honest numbers 👇
+
+We ran a Monte Carlo simulation on the backtest trades of AITR Steady v1.20 (our MT5 robot):
+• Backtest (Jan 2021 – Nov 2026, $25,000 start): +$211,368 net profit, max drawdown 7.76%
+• Simulation: median 12-month return about 40%
+• Worst 5% of simulated years: still about +14%
+• 95th-percentile monthly drawdown: about 6.5%, so the robot brakes (risk ×0.5 below −4%, ×0.25 below −7%)
+• Higher risk is not the answer: 0.30% risk made less profit and more drawdown in our backtest
+
+Caveat: these are backtests and simulations, not a forecast. Real trading adds slippage, outages and losing months. The higher-risk ORB Growth version had a 28.8% max drawdown.
+
+DM us ROBOT for access.
+
+Backtest results. Past performance does not guarantee future results. Not financial advice.
+
+#algotrading #tradingrobot #mt5 #expertadvisor #backtesting #montecarlo #riskmanagement #forextrading #daytrading #aitradingroom

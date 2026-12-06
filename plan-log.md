@@ -18,3 +18,6 @@ Topics already used on Instagram, by date and format. Never repeat a topic in th
 | 2026-12-05 | Carousel | 6 viral edges backtested scorecard (VWAP+MA 108→0, 81%-win scalp PF 1.03, overnight swap, Oops gap, no-stop, turn-of-month) → only survivors in AITR Steady — style: TradeIQ dark explainer, violet accent | research brief (backtest) |
 | 2026-12-05 | Reel | Prop Guardian explainer: 3 guard rules + honest 68%/30% challenge sim + funded backtest — style: TradeIQ explainer + soft music/SFX | product brief (backtest/simulation) |
 | 2026-12-05 | Story | Poll "6 viral edges — how many survived?" + 108→0 scorecard proof + post live / DM ROBOT | research brief (backtest) |
+| 2026-12-06 | Carousel | "What can a robot realistically make?" Monte Carlo deep-dive: ~40% median / ~14% worst-5% year (sim), backtest +$211,368 / DD 7.76%, brakes, Steady vs Growth + 0.30% risk test — style: TradeIQ dark explainer, orange accent | product brief (backtest/simulation) |
+| 2026-12-06 | Reel | "5 upgrades we tested and rejected" (breakeven, reverse at stop, mid-box, US30, 0.30% risk) → what stayed in AITR Steady — style: TradeIQ explainer + soft music/SFX | product brief (backtest) |
+| 2026-12-06 | Story | Poll "Robot simulation: typical year? ~100% / ~40%" + Monte Carlo fan proof + post live / DM ROBOT | product brief (simulation) |

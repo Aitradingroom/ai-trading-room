@@ -1,0 +1,15 @@
+We tried to make our trading robot "better". 5 upgrades, 5 rejected.
+
+• Breakeven stops: tested, rejected
+• Reversing at the stop: tested, rejected
+• Entering mid-box: tested, rejected
+• Adding US30: tested, rejected
+• More risk (0.25% → 0.30%): less profit AND more drawdown in the backtest
+
+What stayed in AITR Steady v1.20: simple opening-range rules, a stop on every trade, flat by end of day. Backtest Jan 2021 – Nov 2026 on $25,000: +$211,368 net profit, max drawdown 7.76%. Drawdowns and losing months still happen.
+
+DM us ROBOT for access.
+
+Backtest results. Past performance does not guarantee future results. Not financial advice.
+
+#algotrading #tradingrobot #mt5 #expertadvisor #backtesting #openingrange #riskmanagement #daytrading #tradingstrategy #aitradingroom
