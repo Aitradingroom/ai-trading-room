@@ -1,0 +1,18 @@
+What does a trading robot actually do all day? Here's one day with ours 👇
+
+AITR Steady v1.20 (our MT5 robot) works in 3 sessions:
+• Asia: marks the gold (XAUUSD) Asian range, trades the breakout, 0.8% risk
+• London open: opening-range breakout on indices + FX, 0.25% risk
+• New York open: same rules, plus a news filter that stands aside on big news
+• All day: stop loss on every trade, 10% open-risk cap, drawdown brakes (risk ×0.5 below −4%, ×0.25 below −7%), no martingale or grid
+• Flat by end of day: no overnight positions
+
+Backtest Jan 2021 – Nov 2026, $25,000 start: +$211,368 net profit, max drawdown 7.76%.
+
+Caveat: this is a backtest, not live results. Losing trades, losing days and losing months happen. Charts in the post are illustrations.
+
+DM us ROBOT for access.
+
+Backtest results. Past performance does not guarantee future results. Not financial advice.
+
+#algotrading #tradingrobot #mt5 #expertadvisor #openingrange #goldtrading #backtesting #riskmanagement #daytrading #aitradingroom

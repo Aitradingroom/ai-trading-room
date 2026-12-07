@@ -21,3 +21,6 @@ Topics already used on Instagram, by date and format. Never repeat a topic in th
 | 2026-12-06 | Carousel | "What can a robot realistically make?" Monte Carlo deep-dive: ~40% median / ~14% worst-5% year (sim), backtest +$211,368 / DD 7.76%, brakes, Steady vs Growth + 0.30% risk test — style: TradeIQ dark explainer, orange accent | product brief (backtest/simulation) |
 | 2026-12-06 | Reel | "5 upgrades we tested and rejected" (breakeven, reverse at stop, mid-box, US30, 0.30% risk) → what stayed in AITR Steady — style: TradeIQ explainer + soft music/SFX | product brief (backtest) |
 | 2026-12-06 | Story | Poll "Robot simulation: typical year? ~100% / ~40%" + Monte Carlo fan proof + post live / DM ROBOT | product brief (simulation) |
+| 2026-12-07 | Carousel | "A day with the robot": 3 sessions (Asia gold range 0.8%, London ORB 0.25%, NY ORB + news filter) + safety layer → +$211,368 / DD 7.76% — style: TradeIQ dark explainer, mint-green accent | product brief (backtest) |
+| 2026-12-07 | Reel | Drawdown brakes explained: −4% → risk ×0.5, −7% → ×0.25, position-size bar → max DD 7.76% (backtest) — style: TradeIQ explainer + soft music/SFX | product brief (backtest) |
+| 2026-12-07 | Story | Poll "Account down 5%: trade bigger or cut risk?" + brakes ×1/×0.5/×0.25 proof + post live / DM ROBOT | product brief (backtest) |

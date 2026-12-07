@@ -1,0 +1,14 @@
+When it's losing, our robot trades SMALLER. Most traders do the opposite.
+
+• Normal: full risk per trade
+• Down 4% from the peak: risk cut in half (×0.5)
+• Down 7% from the peak: a quarter of the risk (×0.25)
+• Every trade has a stop loss, no martingale, no grid
+
+AITR Steady v1.20 backtest, Jan 2021 – Nov 2026, $25,000 start: +$211,368 net profit, max drawdown 7.76%. Drawdowns and losing months still happen; the brakes keep them smaller. Chart in the reel is an illustration.
+
+DM us ROBOT for access.
+
+Backtest results. Past performance does not guarantee future results. Not financial advice.
+
+#algotrading #tradingrobot #mt5 #expertadvisor #drawdown #riskmanagement #backtesting #forextrading #daytrading #aitradingroom
