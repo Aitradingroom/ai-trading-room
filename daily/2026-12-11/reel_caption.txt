@@ -1,0 +1,11 @@
+6 years. 4 robots. Watch the curves grow. 📈
+
+AITR V1–V4, MT5 backtests Jan 2021 – Dec 2026 on a $25,000 account: +$76,785 to +$112,940 net, max drawdown 4.0%–6.9%. In our prop-challenge simulation (69 monthly starts each) 99–100% eventually passed.
+
+Stop loss on every trade. No martingale. No grid.
+
+DM us "ROBOT" to rent one for your MT5 account.
+
+Backtest results. Past performance does not guarantee future results. Not financial advice.
+
+#algotrading #tradingbot #mt5 #propfirm #fundedaccount #forex #daytrading #backtest #nasdaq100 #aitradingroom

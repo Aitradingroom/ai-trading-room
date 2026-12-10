@@ -27,3 +27,7 @@ Topics already used on Instagram, by date and format. Never repeat a topic in th
 | 2026-12-10 | Carousel | "Our robot comes in 4 versions": Strategy 1 prop-safe / 2 daily breakout / 3 prop + loss guards (live demo) / 4 growth +$127,895, with DD + prop sim pass rates — style: TradeIQ dark explainer, electric-blue accent | product brief (backtest/simulation) |
 | 2026-12-10 | Reel | Strategy 2 explainer: range breakout → stop → break-even at +0.5R → target 3R → +$70,768 / PF 1.26 / DD $4,807 / 59%–75% sim — style: TradeIQ explainer + soft music/SFX | product brief (backtest/simulation) |
 | 2026-12-10 | Story | Poll "Prop challenge or growth: which robot would you run?" + 4-version bars proof + post live / DM ROBOT | product brief (backtest) |
+| 2026-12-10 | Note | V2 explainer reel moved to daily/2026-12-10/protected/ — reveals method, never post (Mohsen 11 Dec) | rule |
+| 2026-12-11 | Carousel | "4 robots, 6 years, real curves": 99–100% sim pass hook, real MT5 equity curves, numbers table, V4 fastest/calmest, protection list — style: TradeIQ dark, yellow keywords | final backtests 10 Dec (results only) |
+| 2026-12-11 | Reel | Animated real equity curves of AITR V1–V4 + counters + 99–100% sim + DM ROBOT (replaces protected reel) | final backtests 10 Dec (results only) |
+| 2026-12-11 | Story | A/B question "Fastest pass vs lowest drawdown" (reply to story) + net-profit bars + post live / DM ROBOT | final backtests 10 Dec |

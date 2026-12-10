@@ -1,0 +1,15 @@
+4 robots. 6 years of backtests. Here are the real curves. 📈
+
+• AITR V1: +$112,940 on $25k, max drawdown 6.91%
+• AITR V2: +$76,785, max drawdown 4.60%
+• AITR V3: +$102,090, max drawdown 4.20%
+• AITR V4: +$108,912, max drawdown 4.04%, fastest: median 33 trading days to +10%
+• Prop-challenge simulation (69 monthly starts each, 3% daily / 6% total / 10% target): 99–100% eventually passed
+
+Honest note: these are MT5 Strategy Tester backtests (Jan 2021 – Dec 2026). Every robot had losing weeks and drawdowns. Stop loss on every trade, no martingale, no grid.
+
+Want one running on your MT5 account? DM us "ROBOT" to rent it.
+
+Backtest results. Past performance does not guarantee future results. Not financial advice.
+
+#algotrading #tradingrobot #mt5 #expertadvisor #propfirm #fundedtrader #forextrading #nasdaq #backtesting #aitradingroom
