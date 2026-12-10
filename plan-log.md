@@ -24,3 +24,6 @@ Topics already used on Instagram, by date and format. Never repeat a topic in th
 | 2026-12-07 | Carousel | "A day with the robot": 3 sessions (Asia gold range 0.8%, London ORB 0.25%, NY ORB + news filter) + safety layer → +$211,368 / DD 7.76% — style: TradeIQ dark explainer, mint-green accent | product brief (backtest) |
 | 2026-12-07 | Reel | Drawdown brakes explained: −4% → risk ×0.5, −7% → ×0.25, position-size bar → max DD 7.76% (backtest) — style: TradeIQ explainer + soft music/SFX | product brief (backtest) |
 | 2026-12-07 | Story | Poll "Account down 5%: trade bigger or cut risk?" + brakes ×1/×0.5/×0.25 proof + post live / DM ROBOT | product brief (backtest) |
+| 2026-12-10 | Carousel | "Our robot comes in 4 versions": Strategy 1 prop-safe / 2 daily breakout / 3 prop + loss guards (live demo) / 4 growth +$127,895, with DD + prop sim pass rates — style: TradeIQ dark explainer, electric-blue accent | product brief (backtest/simulation) |
+| 2026-12-10 | Reel | Strategy 2 explainer: range breakout → stop → break-even at +0.5R → target 3R → +$70,768 / PF 1.26 / DD $4,807 / 59%–75% sim — style: TradeIQ explainer + soft music/SFX | product brief (backtest/simulation) |
+| 2026-12-10 | Story | Poll "Prop challenge or growth: which robot would you run?" + 4-version bars proof + post live / DM ROBOT | product brief (backtest) |

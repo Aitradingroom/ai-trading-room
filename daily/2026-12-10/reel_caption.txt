@@ -1,0 +1,15 @@
++$70,768 on a $25,000 backtest. Here's how Strategy 2 of our robot trades 👇
+
+• Waits for price to break the day's range (daily volatility breakout)
+• Every trade has a stop loss, no exceptions
+• At +0.5R the stop moves to break-even
+• Target: 3R
+• Backtest Jan 2021 – Dec 2026: profit factor 1.26, max drawdown $4,807, ~32 trades/week
+
+Honest part: drawdowns happen, and in our prop challenge simulation 59% passed within 40 days, 75% eventually. 25% did not pass. Chart in the video is an illustration, not a real trade.
+
+DM us ROBOT for access.
+
+Backtest results. Past performance does not guarantee future results. Not financial advice.
+
+#algotrading #tradingbot #mt5 #breakouttrading #propfirm #forex #riskmanagement #backtest #daytrading #aitradingroom

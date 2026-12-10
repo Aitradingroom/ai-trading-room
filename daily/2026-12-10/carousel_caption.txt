@@ -1,0 +1,16 @@
+Our robot comes in 4 versions. Which one fits you? 👇
+
+MT5 Strategy Tester backtests, Jan 2021 – Dec 2026, $25,000 start:
+• Strategy 1, prop-firm safe: +$68,493, profit factor 1.30, max drawdown $2,723, ~27 trades/week
+• Strategy 2, daily volatility breakout: +$70,768, PF 1.26, max DD $4,807, ~32 trades/week
+• Strategy 3, prop version with daily/max loss guards (runs on our live demo): +$92,491, max DD 4.53%, ~49 trades/week
+• Strategy 4, growth with all modules: +$127,895, PF 1.27, max DD $4,023, ~82 trades/week
+• Same rules in all of them: a stop loss on every trade, no martingale, no grid, intraday trades closed by end of day
+
+Honest part: these are backtests, not live results. In our prop challenge simulations 16–25% of challenges were not passed, and even the growth version had 7 losing months in 6 years.
+
+DM us ROBOT for access.
+
+Backtest results. Past performance does not guarantee future results. Not financial advice.
+
+#algotrading #tradingrobot #mt5 #expertadvisor #propfirm #fundedtrader #backtesting #forextrading #riskmanagement #aitradingroom
