@@ -13,15 +13,8 @@ The opening range breakout (ORB) is one of the oldest intraday ideas: the first 
 
 Most versions of ORB that circulate online don't survive a real backtest (we tested several ourselves). What made the difference here was being very specific about **which event** we trade: the **New York cash open on US indices** — the moment when the biggest volume of the day arrives.
 
-## The rules in general terms
-We are not publishing the exact parameters, because this logic is part of our paid robots. In plain words:
-
-- Mark the **opening range** of the first minutes after the New York cash open.
-- Enter when a candle **closes beyond the range**, but only in the direction of the higher-timeframe trend.
-- **Skip days** when the opening range is too small compared to the normal daily movement — those breakouts tend to be noise.
-- Use a **small stop** just back inside the breakout edge and a **target several times larger** than the risk, so a few big winners pay for many small losses.
-- Trade only in a **window after the open**, close everything before the end of the US session, and take **at most one trade per symbol per day**.
-- **Reduce risk** in the months that were historically weaker in the test.
+## The rules
+This strategy is part of our robots (AI Trading Room Version 1–4), so we don't publish its code, entry/exit rules or parameters — only the general idea and the backtest results.
 
 ## How it was tested
 - MetaTrader 5 Strategy Tester on broker demo data (Alpari-MT5-Demo feed), M5 chart, "1 minute OHLC" modelling with the broker spread.
@@ -59,9 +52,9 @@ We are not publishing the exact parameters, because this logic is part of our pa
 - **Compounding hides the risk.** The jump from $64k to $504k came only from raising risk — and drawdown rose from 21% to 38% with it. Choose risk by the drawdown you can survive, not by the end balance.
 - **Backtests are not live results.** This is a test on broker demo data with modelled spread. Real fills, slippage and changing markets can make live results worse.
 
-## Want the robot?
-The code and parameter files are not public — this strategy is part of our paid robots (AITR Steady, AITR Prop Guardian, AITR ORB Growth).
+## Want to rent the robot?
+The code and parameter files are not public — this strategy is part of our robots (AI Trading Room Version 1–4: AITR V1, V2, V3, V4 — see the [main page](../../#our-robots-for-rent)).
 
-**Want the robot? Message us on Instagram @aitradingroom or join our Telegram channel.**
+**Want to rent the robot? Message us on Instagram @aitradingroom or join our Telegram channel.**
 
-> **Disclaimer:** Research and education only, not financial advice. Nothing here is a signal service. Backtests are not live results, past performance does not predict future returns, and trading leveraged products can lose more than you deposit.
+> **Disclaimer:** Research and education only, not financial advice. Past performance does not guarantee future results. Nothing here is a signal service. Backtests are not live results, past performance does not predict future returns, and trading leveraged products can lose more than you deposit.

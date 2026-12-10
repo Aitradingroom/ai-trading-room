@@ -24,12 +24,8 @@ Each one was run on five sessions (broker server time):
 - London/New York overlap 15:00–19:00
 - London morning 10:00–15:00
 
-## The rules in general terms
-Because the breakout family here overlaps with the logic of our paid robots, we are not publishing the code or exact parameters. In plain words, every combination followed the same frame:
-
-- A fixed **0.5% risk** per trade and a target that is a **multiple of the risk**.
-- **At most one trade per day**, and **flat at the end of the session** — nothing held overnight.
-- Results measured in **R** (multiples of the amount risked), so markets and periods can be compared fairly.
+## The rules
+This strategy is part of our robots (AI Trading Room Version 1–4), so we don't publish its code, entry/exit rules or parameters — only the general idea and the backtest results.
 
 ## How it was tested
 - MetaTrader 5 Strategy Tester on broker demo data (Alpari-MT5-Demo feed), M5 chart, "1 minute OHLC" modelling with the broker spread.
@@ -58,9 +54,9 @@ Because the breakout family here overlaps with the logic of our paid robots, we 
 
 Next up: we take the London open seriously — London ORB on EURUSD, GBPUSD, DAX and the JPY crosses.
 
-## Want the robot?
-The code is not public — the breakout logic tested here is part of our paid robots (AITR Steady, AITR Prop Guardian, AITR ORB Growth).
+## Want to rent the robot?
+The code is not public — the breakout logic tested here is part of our robots (AI Trading Room Version 1–4: AITR V1, V2, V3, V4 — see the [main page](../../#our-robots-for-rent)).
 
-**Want the robot? Message us on Instagram @aitradingroom or join our Telegram channel.**
+**Want to rent the robot? Message us on Instagram @aitradingroom or join our Telegram channel.**
 
-> **Disclaimer:** Research and education only, not financial advice. Nothing here is a signal service. Backtests are not live results, past performance does not predict future returns, and trading leveraged products can lose more than you deposit.
+> **Disclaimer:** Research and education only, not financial advice. Past performance does not guarantee future results. Nothing here is a signal service. Backtests are not live results, past performance does not predict future returns, and trading leveraged products can lose more than you deposit.

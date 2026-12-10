@@ -11,19 +11,8 @@ We rebuilt the breakout around London and tested it on EURUSD and GBPUSD, then c
 ## The idea
 The opening range breakout (ORB) marks the high and low of the first part of a session and trades a decisive break of that range, betting that the opening push keeps going. The logic behind it is simple: a market tends to move most when its main trading centre opens. For EUR and GBP pairs — and for European stock indices — that centre is London.
 
-## The rules in general terms
-We are not publishing the exact parameters, because this logic is part of our paid robots. In plain words:
-
-- Mark the **opening range** of the first part of the London session.
-- Enter when a candle **closes beyond the range**, only in the direction of the higher-timeframe trend.
-- Put the **stop on the other side of the range** and aim for a **target several times larger** than the risk.
-- Only take entries in a **limited window after the open**, and be **flat before the end of the session**.
-
-### How the settings were chosen
-Instead of picking the single best backtest, we ran a **72-combination grid** and kept only settings that were:
-- positive in the **training period (2021–2024)** AND in the **test period (2025–2026)**,
-- on **both** EURUSD and GBPUSD,
-- with **positive neighbours** (nearby settings also worked, so the result isn't a lucky spike).
+## The rules
+This strategy is part of our robots (AI Trading Room Version 1–4), so we don't publish its code, entry/exit rules or parameters — only the general idea and the backtest results.
 
 ## How it was tested
 - MetaTrader 5 Strategy Tester on broker demo data (Alpari-MT5-Demo feed), M5 chart, "1 minute OHLC" modelling with the broker spread.
@@ -50,9 +39,9 @@ Instead of picking the single best backtest, we ran a **72-combination grid** an
 - **Robustness beats the best number.** Settings had to survive train *and* test on two pairs, with good neighbours — that's why we trust this more than a single optimised curve.
 - **Backtests are not live results.** This is a test on broker demo data with modelled spread; real fills and changing markets can make results worse.
 
-## Want the robot?
-The code and parameter files are not public — this strategy is part of our paid robots (AITR Steady, AITR Prop Guardian, AITR ORB Growth).
+## Want to rent the robot?
+The code and parameter files are not public — this strategy is part of our robots (AI Trading Room Version 1–4: AITR V1, V2, V3, V4 — see the [main page](../../#our-robots-for-rent)).
 
-**Want the robot? Message us on Instagram @aitradingroom or join our Telegram channel.**
+**Want to rent the robot? Message us on Instagram @aitradingroom or join our Telegram channel.**
 
-> **Disclaimer:** Research and education only, not financial advice. Nothing here is a signal service. Backtests are not live results, past performance does not predict future returns, and trading leveraged products can lose more than you deposit.
+> **Disclaimer:** Research and education only, not financial advice. Past performance does not guarantee future results. Nothing here is a signal service. Backtests are not live results, past performance does not predict future returns, and trading leveraged products can lose more than you deposit.
