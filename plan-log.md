@@ -31,3 +31,6 @@ Topics already used on Instagram, by date and format. Never repeat a topic in th
 | 2026-12-11 | Carousel | "4 robots, 6 years, real curves": 99–100% sim pass hook, real MT5 equity curves, numbers table, V4 fastest/calmest, protection list — style: TradeIQ dark, yellow keywords | final backtests 10 Dec (results only) |
 | 2026-12-11 | Reel | Animated real equity curves of AITR V1–V4 + counters + 99–100% sim + DM ROBOT (replaces protected reel) | final backtests 10 Dec (results only) |
 | 2026-12-11 | Story | A/B question "Fastest pass vs lowest drawdown" (reply to story) + net-profit bars + post live / DM ROBOT | final backtests 10 Dec |
+| 2026-12-16 | Carousel | "AITR V4 upgraded": 3.77% max DD hook, before/after (+$108,912→+$111,366, 4.04%→3.77%, 33→31 days), 30+ ideas→1 survived, prop sim + protection, honest part — style: TradeIQ dark, yellow keywords | V4 update 11 Dec (results only) |
+| 2026-12-16 | Reel | Research: "30+ viral ideas tested, only 1 survived" PF scorecard → survivor in AITR V4 — style: TradeIQ explainer + soft music/SFX | research brief (backtest) |
+| 2026-12-16 | Story | A/B "viral 92% pass claim: trust it or backtest it?" (reply to story) + V4 before/after proof + post live / DM ROBOT | research + V4 update |

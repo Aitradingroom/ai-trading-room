@@ -1,0 +1,11 @@
+We tested 30+ viral trading ideas in one day. Only ONE survived. 🧪
+
+Our backtests (2021–2026, costs included): inside-bar breakouts PF 0.87, liquidity sweep & reclaim 0.88–1.00, fading big-volume candles 0.50–0.96, gold "92% prop pass" SAR failed, famous 1-/5-min scalps lost after costs, VWAP + EMA combos: none profitable in both halves.
+
+The one survivor went into AITR V4: +$111,366 net on $25k, max drawdown 3.77% (backtest). Losing weeks included.
+
+DM us "ROBOT" to rent it for your MT5 account.
+
+Backtest results. Past performance does not guarantee future results. Not financial advice.
+
+#algotrading #tradingstrategy #backtesting #mt5 #tradingbot #propfirm #daytrading #forex #scalping #aitradingroom

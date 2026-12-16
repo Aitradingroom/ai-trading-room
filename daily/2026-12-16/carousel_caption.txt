@@ -1,0 +1,15 @@
+AITR V4 just got an upgrade: calmer AND more profitable. 📉➡️📈
+
+• Max drawdown: 4.04% → 3.77% (6 years of backtests)
+• Net profit on $25k: +$108,912 → +$111,366
+• Prop-challenge simulation: 100% of 69 monthly starts eventually passed, 0 failures, median 31 trading days
+• Where it came from: we tested 30+ popular ideas in one day. Only ONE survived MT5 testing
+• Built-in protection: position size shrinks near the prop firm's 6% loss limit (deepest point in 276 simulated challenges: -5.3%)
+
+Honest note: MT5 Strategy Tester backtests (Alpari data, Jan 2021 – Dec 2026) and simulations, not live results. Every robot has losing weeks and drawdowns. The new V4 runs on our live demo since 11 Dec. Stop loss on every trade, no martingale, no grid.
+
+Want it on your MT5 account? DM us "ROBOT" to rent it.
+
+Backtest results. Past performance does not guarantee future results. Not financial advice.
+
+#algotrading #tradingrobot #mt5 #expertadvisor #propfirm #fundedtrader #forextrading #backtesting #riskmanagement #aitradingroom
