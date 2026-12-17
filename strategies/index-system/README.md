@@ -1,6 +1,6 @@
 # Turn-of-the-month + IBS on an index basket
 
-**Platform:** MetaTrader 5 (Expert Advisor)  
+**Platform:** MetaTrader 5 (write-up only)  
 **Verdict:** ⚠️ Weak — two documented edges together gave a smoother curve, but still not worth trading after costs
 
 ## The hook
@@ -27,8 +27,7 @@ Everything runs on the **daily** bar, long only. The EA acts once per day, a sho
 - A safety exit closes the position if it has been held too long.
 
 **B) IBS pullback**
-- Buy when the last day closed in the **bottom part of its own range** (low IBS) *and* price is well below its recent high (a pullback band based on the average daily range).
-- Sell when a day closes **above the previous day's high** — the bounce.
+- Buy an index after a weak close during a pullback, sell into the bounce (general idea as in post #4; exact rules not published).
 
 **Position size: volatility targeting**
 - Each position is sized so that a calmer index gets a larger position and a wilder index a smaller one (target volatility ÷ recent annualised volatility).
@@ -51,7 +50,7 @@ Combining the two weak edges **smoothed the equity curve** — the diversificati
 - **"Weak" is an honest verdict.** Not every idea is a disaster or a goldmine; many just don't pay enough to be worth the risk and the effort.
 
 ## Files
-- [`Index_System.mq5`](Index_System.mq5) — the MT5 EA: multi-index basket, turn-of-the-month and IBS components (each can be switched on/off), volatility-targeted sizing with per-position and basket caps, monthly/yearly and per-component report
+- Write-up only. The EA code was removed in December 2026 because its IBS component is related to our robots (AITR V1–V4).
 - Related: [IBS mean reversion on stock indices (post #4)](../ibs-mean-reversion/)
 
 > **Disclaimer:** Research and education only, not financial advice. Nothing here is a signal service. Backtests are not live results, past performance does not predict future returns, and trading leveraged products can lose more than you deposit.

@@ -1,6 +1,6 @@
 # IBS mean reversion on stock indices: a real edge, almost eaten by costs
 
-**Platform:** MetaTrader 5 (Expert Advisors) + TradingView (Pine Script)  
+**Platform:** MetaTrader 5 + TradingView (write-up only)  
 **Verdict:** ⚠️ Weak — the edge is real but small after costs, and the basket version needed a hard cap to survive
 
 ## The hook
@@ -20,30 +20,18 @@ This post is about both: a small edge that survives, and a diversification idea 
 
 The popular observation is that stock indices tend to bounce after a close near the low, especially when the market has already pulled back. We combined the IBS filter with a simple pullback band, which is a common way this rule is shared in short-term index-trading research.
 
-## The exact rules
-Everything is on the **daily** bar.
+## The rules (general idea only)
+Everything is on the **daily** bar, long only.
+- **Entry:** the last day closed near its **low** (low IBS) while the index was in a **pullback** from its recent highs.
+- **Exit:** when the bounce comes. No stop loss in the research version — the trade waits for the bounce (one more reason the worst month was so bad).
+- **Basket version:** many indices at once, each position a fixed share of equity, later with a cap on total exposure.
 
-**Entry (long only by default)**
-- IBS of the last closed day **< 0.3**, and
-- the close is **below the pullback band**:
-  `band = highest high of the last 10 days − 2.5 × average (high − low) of the last 25 days`
-- The order is placed at the next bar open (the Pine version fills at the close).
-
-**Exit**
-- When a day closes **above the previous day's high**.
-- No stop loss and no time stop: the trade waits for the bounce.
-
-**Size**
-- Single-index EA: position notional = `InpExposure` × equity (default 1.0 = fully invested).
-- Basket EA: each position = 0.25 × equity (`InpExpo`), and the **total** notional of all open positions is capped at 1.0 × equity (`InpMaxGross`). New entries are skipped when the basket is full.
-
-The single-index EA also has optional short trades (mirror rules) and an optional "reverse martingale" size step after wins; both are **off** by default.
+> **Why there is no code or exact parameters here:** an IBS component is related to the AI Trading Room robots (AITR V1–V4), so we removed the code and settings from this post (December 2026). The research story and results stay.
 
 ## How we tested it
 - MetaTrader 5 Strategy Tester on CFD stock indices from a retail broker, so spread and overnight financing are included in the result.
-- **Single index:** `IBS_MeanReversion.mq5`, one index at a time. It prints trades, wins, win rate and average days held at the end of each run.
-- **Basket:** `IBS_Portfolio.mq5` on a list of major indices (US500, US30, NAS100, GER40, UK100, JP225, FRA40, EU50, AUS200, HK50, ESP35 and similar names; names the broker does not have are skipped). It prints a monthly report — share of positive months, average, worst and best month — plus yearly returns and per-symbol results.
-- The Pine version lets you check the same rule visually on TradingView.
+- **Single index:** one index at a time.
+- **Basket:** a list of major indices (US500, US30, NAS100, GER40, UK100, JP225, FRA40, EU50, AUS200, HK50, ESP35 and similar), with a monthly report — share of positive months, average, worst and best month — plus yearly returns and per-symbol results.
 
 ## What happened
 **Single index:** the edge is **real but small**. The rule does tend to catch bounces, but on CFD indices a good part of it goes to the spread and the overnight financing you pay while you wait for the exit.
@@ -61,8 +49,6 @@ We describe the rest qualitatively on purpose: the exact numbers depend heavily 
 - **Risk limits cost return.** A cap that fixes the blow-up often removes the profit too. If a strategy only makes money when its risk is uncapped, it is not a good strategy.
 
 ## Files
-- [`IBS_MeanReversion.mq5`](IBS_MeanReversion.mq5) — single-symbol EA (IBS threshold, pullback band, exposure, optional shorts and size step as inputs)
-- [`IBS_Portfolio.mq5`](IBS_Portfolio.mq5) — basket EA with per-position size, total exposure cap and a monthly/yearly report
-- [`ibs_mean_reversion.pine`](ibs_mean_reversion.pine) — TradingView strategy with the same rule, for visual checking
+Write-up only. The code was removed in December 2026 to protect our robots.
 
 > **Disclaimer:** Research and education only, not financial advice. Nothing here is a signal service. Backtests are not live results, past performance does not predict future returns, and trading leveraged products can lose more than you deposit.
