@@ -1,0 +1,15 @@
+Same robot. One change. Simulated prop pass rate: 52% → 96%. 🧪
+
+4 lessons from our own backtest lab:
+• Smaller risk per trade passed more challenges: an earlier AITR V1 went from 52% to 96% in our prop-challenge simulation
+• We found a bug in our own tests (parallel runs read the news file badly), fixed it and re-ran every test
+• We check data the robot has never seen: Jul–Dec 2020, V1 +9.6%, V3 +8.3%, V2 −$1,204
+• We only rent out what survived: AITR V1–V4, +$76,785 to +$112,940 net on $25k, max drawdown 3.77%–6.91% (backtests 2021–2026)
+
+Honest note: MT5 Strategy Tester backtests (Alpari data) and simulations (3% daily / 6% max loss / 10% target), not live results. Every robot has losing weeks and drawdowns. Stop loss on every trade, no martingale, no grid.
+
+Want one on your MT5 account? DM us "ROBOT" to rent it.
+
+Backtest results. Past performance does not guarantee future results. Not financial advice.
+
+#algotrading #tradingrobot #mt5 #expertadvisor #propfirm #fundedtrader #backtesting #riskmanagement #forextrading #aitradingroom

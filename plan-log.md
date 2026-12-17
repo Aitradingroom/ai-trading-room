@@ -34,3 +34,7 @@ Topics already used on Instagram, by date and format. Never repeat a topic in th
 | 2026-12-16 | Carousel | "AITR V4 upgraded": 3.77% max DD hook, before/after (+$108,912→+$111,366, 4.04%→3.77%, 33→31 days), 30+ ideas→1 survived, prop sim + protection, honest part — style: TradeIQ dark, yellow keywords | V4 update 11 Dec (results only) |
 | 2026-12-16 | Reel | Research: "30+ viral ideas tested, only 1 survived" PF scorecard → survivor in AITR V4 — style: TradeIQ explainer + soft music/SFX | research brief (backtest) |
 | 2026-12-16 | Story | A/B "viral 92% pass claim: trust it or backtest it?" (reply to story) + V4 before/after proof + post live / DM ROBOT | research + V4 update |
+| 2026-12-17 | Carousel | RESEARCH "Lab notes": 52%→96% sim pass with smaller risk, test bug fixed + re-run, out-of-sample Jul–Dec 2020 (V2 −$1,204 shown), V1–V4 results table — style: TradeIQ dark, yellow keywords | research brief (backtest/simulation) |
+| 2026-12-17 | Reel | SHOWCASE "276 simulated prop challenges, deepest −5.3% vs 6% limit" + V1–V4 pass/median days + protection illustration — style: TradeIQ explainer + soft music/SFX | final backtests 10–11 Dec (results only) |
+| 2026-12-17 | Story | A/B "what fails more traders: not enough profit vs loss limit" (reply to story) + 52%→96% proof + post live / DM ROBOT | research brief (simulation) |
+| 2026-12-17 | Note | Chrome not connected — not auto-scheduled; files + checklist sent to Mohsen | ops |

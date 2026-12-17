@@ -1,0 +1,13 @@
+276 simulated prop challenges. The deepest any robot got: −5.3%. The limit was −6%. 🛡️
+
+4 robots × 69 monthly starts (2021–2026), rules 3% daily / 6% max loss / 10% target:
+AITR V1 100% passed · V2 99% · V3 100% · V4 100% (median 31 trading days).
+Position size shrinks automatically as an account gets close to the loss limit.
+
+Simulation from MT5 backtests, not live results. Every robot has losing weeks and drawdowns.
+
+DM us "ROBOT" to rent one for your MT5 account.
+
+Backtest results. Past performance does not guarantee future results. Not financial advice.
+
+#propfirm #fundedtrader #propchallenge #algotrading #mt5 #tradingrobot #expertadvisor #riskmanagement #forex #aitradingroom
