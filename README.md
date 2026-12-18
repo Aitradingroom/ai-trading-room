@@ -24,10 +24,11 @@ New research is posted one topic at a time. Each post has its own folder with a 
 | 13 | [London opening range breakout: EURUSD, GBPUSD, DAX and the JPY crosses](strategies/london-orb/) | Strategy research (results only, robot) | MT5 |
 | 14 | [One account, five markets: London + New York ORB together, risk 0.5–2%](strategies/portfolio-5/) | Strategy research (results only, robot) | MT5 |
 | 15 | [IVB: the viral "Initial Volatility Breakout" claim vs MT5](strategies/ivb-fail/) | Strategy research (failed) | MT5 |
+| 16 | [Forex squeeze breakout: a classic idea, rejected](strategies/range-breakout-fx/) | Strategy research (rejected, write-up only) | MT5 + TradingView |
 
 ## Coming next
-- Forex squeeze breakout: rejected
 - 5 tricks to cut drawdown, tested
+- Why $5k → $3.5M backtests lie (the compounding trap)
 - …and more from our research log
 
 ## Our robots (for rent)
