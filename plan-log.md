@@ -38,3 +38,6 @@ Topics already used on Instagram, by date and format. Never repeat a topic in th
 | 2026-12-17 | Reel | SHOWCASE "276 simulated prop challenges, deepest −5.3% vs 6% limit" + V1–V4 pass/median days + protection illustration — style: TradeIQ explainer + soft music/SFX | final backtests 10–11 Dec (results only) |
 | 2026-12-17 | Story | A/B "what fails more traders: not enough profit vs loss limit" (reply to story) + 52%→96% proof + post live / DM ROBOT | research brief (simulation) |
 | 2026-12-17 | Note | Chrome not connected — not auto-scheduled; files + checklist sent to Mohsen | ops |
+| 2026-12-18 | Carousel | SHOWCASE "4 robots, 4 different engines": why 4 robots (bad months rarely line up, V2 most independent), V1–V4 result cards, −5.3% vs 6% + OOS honest part — style: TradeIQ dark, yellow keywords | final backtests 10–11 Dec (results only) |
+| 2026-12-18 | Reel | RESEARCH "4 famous scalping setups, all lost after costs" (Holy Grail, H2/L2, Turtle Soup, Volman block breaks; PF ~1.0 before costs) → robots built from survivors — style: TradeIQ explainer + soft music/SFX | research brief (backtest) |
+| 2026-12-18 | Story | A/B "1 robot/1 account vs 4 robots/4 accounts" (reply to story) + V1–V4 DD/sim table + post live / DM ROBOT | final backtests |

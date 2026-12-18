@@ -1,0 +1,16 @@
+Why we built 4 robots instead of one. 🤖🤖🤖🤖
+
+Each version trades a different engine, so their bad months rarely line up. That's the "4 robots, 4 prop accounts" idea.
+• AITR V1: +$112,940 net, max DD 6.91%, 100% sim pass, median 35 trading days
+• AITR V2: +$76,785 net, max DD 4.60%, 99% sim pass (0 failures), median 44 days, the most independent of the four
+• AITR V3: +$102,090 net, max DD 4.20% (2.81% with the funded layer), 100% sim pass, median 37 days
+• AITR V4: +$111,366 net, max DD 3.77%, 100% sim pass, median 31 days, the fastest and calmest
+• 276 simulated challenges: the deepest any robot got was −5.3% vs the 6% limit
+
+Honest note: MT5 Strategy Tester backtests 2021–2026 (Alpari data, $25,000 start each) and prop-challenge simulations (3% daily / 6% max loss / 10% target, 69 monthly starts, no time limit), not live results. Out-of-sample Jul–Dec 2020: V2 lost $1,204. Every robot has losing weeks and drawdowns. Stop loss on every trade, no martingale, no grid.
+
+Want one (or all four) on your MT5? DM us "ROBOT" to rent it.
+
+Backtest results. Past performance does not guarantee future results. Not financial advice.
+
+#propfirm #fundedtrader #propchallenge #algotrading #tradingrobot #mt5 #expertadvisor #riskmanagement #forextrading #aitradingroom
