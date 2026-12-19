@@ -1,0 +1,18 @@
+The number viral trading setups never show you: profit factor. 📉
+
+Profit factor = money won ÷ money lost. 1.0 is break-even, below 1.0 loses money. We backtested popular setups on MT5 (2021–2026, spread + commission included):
+• "15-min range close" claim: profit factor 1.03, too thin to trust
+• Sweep & reclaim / Quasimodo: 0.88–1.00 with any filter
+• Inside-bar breakouts: 0.87
+• Fading big-volume candle highs/lows: 0.50–0.96
+• VWAP + EMA combos: none profitable in both halves; gold "92% prop pass" Parabolic SAR: failed
+
+Out of 30+ ideas we tested in one day, only ONE survived MT5 testing and was added to AITR V4 (backtest 2021–2026: +$111,366, max DD 3.77%, $25,000 start).
+
+Honest note: these are backtests, not live results. Our robots also have losing weeks and drawdowns.
+
+Want a robot built only from edges that survived testing? DM us "ROBOT" to rent it.
+
+Backtest results. Past performance does not guarantee future results. Not financial advice.
+
+#backtesting #tradingstrategy #profitfactor #algotrading #priceaction #tradingrobot #mt5 #propfirm #forextrading #aitradingroom
