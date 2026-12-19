@@ -25,10 +25,11 @@ New research is posted one topic at a time. Each post has its own folder with a 
 | 14 | [One account, five markets: London + New York ORB together, risk 0.5–2%](strategies/portfolio-5/) | Strategy research (results only, robot) | MT5 |
 | 15 | [IVB: the viral "Initial Volatility Breakout" claim vs MT5](strategies/ivb-fail/) | Strategy research (failed) | MT5 |
 | 16 | [Forex squeeze breakout: a classic idea, rejected](strategies/range-breakout-fx/) | Strategy research (rejected, write-up only) | MT5 + TradingView |
+| 17 | [Can a filter cut drawdown? Five popular tricks tested on a 5-market portfolio](strategies/drawdown-control/) | Risk research (write-up only) | MT5 |
 
 ## Coming next
-- 5 tricks to cut drawdown, tested
 - Why $5k → $3.5M backtests lie (the compounding trap)
+- NY ORB Signal: a free TradingView indicator
 - …and more from our research log
 
 ## Our robots (for rent)
