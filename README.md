@@ -26,9 +26,9 @@ New research is posted one topic at a time. Each post has its own folder with a 
 | 15 | [IVB: the viral "Initial Volatility Breakout" claim vs MT5](strategies/ivb-fail/) | Strategy research (failed) | MT5 |
 | 16 | [Forex squeeze breakout: a classic idea, rejected](strategies/range-breakout-fx/) | Strategy research (rejected, write-up only) | MT5 + TradingView |
 | 17 | [Can a filter cut drawdown? Five popular tricks tested on a 5-market portfolio](strategies/drawdown-control/) | Risk research (write-up only) | MT5 |
+| 18 | [Why "$5k → $3.5M" backtests lie: the compounding trap](docs/compounding-trap/) | Education (write-up only) | — |
 
 ## Coming next
-- Why $5k → $3.5M backtests lie (the compounding trap)
 - NY ORB Signal: a free TradingView indicator
 - …and more from our research log
 
