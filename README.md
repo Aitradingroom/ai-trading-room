@@ -27,10 +27,13 @@ New research is posted one topic at a time. Each post has its own folder with a 
 | 16 | [Forex squeeze breakout: a classic idea, rejected](strategies/range-breakout-fx/) | Strategy research (rejected, write-up only) | MT5 + TradingView |
 | 17 | [Can a filter cut drawdown? Five popular tricks tested on a 5-market portfolio](strategies/drawdown-control/) | Risk research (write-up only) | MT5 |
 | 18 | [Why "$5k → $3.5M" backtests lie: the compounding trap](docs/compounding-trap/) | Education (write-up only) | — |
+| 19 | [Volume tools on CFD tick volume: four famous rules, zero winners](research/volume-tools/) | Research (failed, write-up only) | MT5 |
 
 ## Coming next
-- NY ORB Signal: a free TradingView indicator
+- Viral claims tested: the "15-minute range close" on US500, inside-bar breakouts and more
 - …and more from our research log
 
 ## About
+AI Trading Room Lab, our educational platform: https://aitradingroomlab.com
+
 AI Trading Room — research by Mohsen, coded and tested with Claude (Anthropic). Code is released under the MIT License (see `LICENSE`).
