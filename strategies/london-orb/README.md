@@ -39,9 +39,9 @@ This strategy is part of our robots (AI Trading Room Version 1–4), so we don't
 - **Robustness beats the best number.** Settings had to survive train *and* test on two pairs, with good neighbours — that's why we trust this more than a single optimised curve.
 - **Backtests are not live results.** This is a test on broker demo data with modelled spread; real fills and changing markets can make results worse.
 
-## Want to rent the robot?
-The code and parameter files are not public — this strategy is part of our robots (AI Trading Room Version 1–4: AITR V1, V2, V3, V4 — see the [main page](../../#our-robots-for-rent)).
+## Code
+The code and parameter files are not public — this strategy is part of our private robots, so we share the general idea and the results only.
 
-**Want to rent the robot? Message us on Instagram @aitradingroom or join our Telegram channel.**
+Research and education only, not financial advice. Past performance does not guarantee future results.
 
 > **Disclaimer:** Research and education only, not financial advice. Past performance does not guarantee future results. Nothing here is a signal service. Backtests are not live results, past performance does not predict future returns, and trading leveraged products can lose more than you deposit.

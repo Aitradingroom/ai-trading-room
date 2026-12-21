@@ -54,9 +54,9 @@ This strategy is part of our robots (AI Trading Room Version 1–4), so we don't
 
 Next up: we take the London open seriously — London ORB on EURUSD, GBPUSD, DAX and the JPY crosses.
 
-## Want to rent the robot?
-The code is not public — the breakout logic tested here is part of our robots (AI Trading Room Version 1–4: AITR V1, V2, V3, V4 — see the [main page](../../#our-robots-for-rent)).
+## Code
+The code is not public — the breakout logic tested here is part of our private robots, so we share the results only.
 
-**Want to rent the robot? Message us on Instagram @aitradingroom or join our Telegram channel.**
+Research and education only, not financial advice. Past performance does not guarantee future results.
 
 > **Disclaimer:** Research and education only, not financial advice. Past performance does not guarantee future results. Nothing here is a signal service. Backtests are not live results, past performance does not predict future returns, and trading leveraged products can lose more than you deposit.

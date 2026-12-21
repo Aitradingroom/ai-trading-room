@@ -32,7 +32,7 @@ When you judge any backtest — ours, a seller's, or an influencer's — skip th
 In [post #14](../../strategies/portfolio-5/) you can see these side by side: at 0.5% risk the backtest's max drawdown was 25% and the worst month −12%; at 2% risk it was 58% and −36%. Same strategy, same markets — the only thing that changed was risk.
 
 ## How this changed our own reporting
-This is why our robot results are reported differently: a fixed $25,000 start, max drawdown, prop-challenge **simulations** with a 6% loss floor, and an out-of-sample check — not a compounded end balance. See the [main page](../../#our-robots-for-rent).
+This is why we report our own research differently: a fixed starting balance, max drawdown, prop-challenge **simulations** with a loss floor, and an out-of-sample check — not a compounded end balance.
 
 ## The lesson for you
 - **A huge compounded curve tells you almost nothing.** It mostly measures how long the test ran and how much risk was used.

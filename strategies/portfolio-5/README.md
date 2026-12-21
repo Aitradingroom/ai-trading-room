@@ -48,9 +48,9 @@ How to read it:
 - **Diversifying across sessions helped** — 70%+ positive months with ~4 trades a day — but it does not remove losing months.
 - **Compounded backtests lie by default.** Big curves need realistic limits (max lot, liquidity, slippage). We wrote more about this in our upcoming education post on the compounding trap.
 
-## Want to rent the robot?
-The code and settings are not public — this portfolio is part of our robots (AI Trading Room Version 1–4). See the [main page](../../#our-robots-for-rent) for their backtest headline numbers.
+## Code
+The code and settings are not public — this portfolio is related to our private robots, so we share the general idea and the results only.
 
-**Want to rent the robot? Message us on Instagram @aitradingroom or join our Telegram channel.**
+Research and education only, not financial advice. Past performance does not guarantee future results.
 
 > **Disclaimer:** Research and education only, not financial advice. Past performance does not guarantee future results. Backtests are not live results, and trading leveraged products can lose more than you deposit.

@@ -52,9 +52,9 @@ This strategy is part of our robots (AI Trading Room Version 1–4), so we don't
 - **Compounding hides the risk.** The jump from $64k to $504k came only from raising risk — and drawdown rose from 21% to 38% with it. Choose risk by the drawdown you can survive, not by the end balance.
 - **Backtests are not live results.** This is a test on broker demo data with modelled spread. Real fills, slippage and changing markets can make live results worse.
 
-## Want to rent the robot?
-The code and parameter files are not public — this strategy is part of our robots (AI Trading Room Version 1–4: AITR V1, V2, V3, V4 — see the [main page](../../#our-robots-for-rent)).
+## Code
+The code and parameter files are not public — this strategy is part of our private robots, so we share the general idea and the results only.
 
-**Want to rent the robot? Message us on Instagram @aitradingroom or join our Telegram channel.**
+Research and education only, not financial advice. Past performance does not guarantee future results.
 
 > **Disclaimer:** Research and education only, not financial advice. Past performance does not guarantee future results. Nothing here is a signal service. Backtests are not live results, past performance does not predict future returns, and trading leveraged products can lose more than you deposit.

@@ -52,11 +52,11 @@ We also tried combinations of them.
 - **Beware the equity-curve filter.** It looks smart on a chart but tends to buy back size after the rebound has already happened.
 - **Test your risk rules like you test your entries.** A rule that "feels safe" can quietly cost you a quarter of your profit.
 
-This is why our rental robots are built around a small base risk first, with protection on top. Their own protection layer (position size shrinks as an account approaches a prop firm's loss floor) is separate and stays private — see the results in the main README.
+This is why our own robots are built around a small base risk first, with protection on top. That protection layer is separate and stays private.
 
 ## Files
 Write-up only. This test ran on a portfolio closely related to our robots, so the code and settings stay private; we share the general ideas and the results.
 
-**Want to rent the robot? Message us on Instagram @aitradingroom or join our Telegram channel.**
+Research and education only, not financial advice. Past performance does not guarantee future results.
 
 > **Disclaimer:** Research and education only, not financial advice. Past performance does not guarantee future results. Backtests are not live results, and trading leveraged products can lose more than you deposit.
