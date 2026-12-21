@@ -1,0 +1,15 @@
+5 tests we use to try to break a strategy before it goes into a robot. 🔬
+
+• Test 1, real costs: famous scalping setups had a profit factor of about 1.0 before costs, all lost after costs
+• Test 2, both halves of the data: VWAP + EMA combos, none profitable in both halves
+• Test 3, unseen data (Jul–Dec 2020): AITR V1 +9.6%, V3 +8.3%, V2 −$1,204. We show the loss too
+• Test 4, bugs in the test itself: parallel tests read the news file badly, so we fixed it and re-ran everything
+• Test 5, 276 simulated prop challenges: deepest point −5.3% vs the 6% limit
+
+In one day we tested 30+ popular ideas and only one survived. Our robots AITR V1–V4 are built only from what survived. They still have losing weeks and drawdowns.
+
+DM us ROBOT to rent one for your MT5 account.
+
+Backtest results (MT5, 2021–2026, costs included). Prop figures are simulations. Past performance does not guarantee future results. Not financial advice.
+
+#algotrading #backtesting #tradingresearch #mt5 #tradingrobot #propfirm #scalping #forextrading #quanttrading #aitradingroom

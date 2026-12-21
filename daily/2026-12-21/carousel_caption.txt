@@ -1,0 +1,16 @@
+Meet AITR V1: +$112,940 net profit in our MT5 backtest (2021–2026, $25,000 start). 📈
+
+What the backtest shows:
+• Net profit +$112,940, max drawdown 6.91%
+• Prop challenge simulation: 69 monthly starts, all 69 eventually passed (0 failures), median 35 trading days
+• Out-of-sample check Jul–Dec 2020 (before the test period): +9.6%
+• Stop loss on every trade. No martingale, no grid
+• Position size shrinks automatically near the prop firm's 6% loss floor
+
+The honest part: V1 has the highest profit of our 4 robots, and also the deepest drawdown (6.91% vs 3.77–4.60% for V2–V4). It has losing weeks. In the same out-of-sample check, AITR V2 lost −$1,204.
+
+Want AITR V1 on your MT5 account? DM us ROBOT to rent it.
+
+Backtest results. Prop challenge figures are simulations (3% daily / 6% max loss / 10% target, no time limit). Past performance does not guarantee future results. Not financial advice.
+
+#algotrading #tradingrobot #mt5 #expertadvisor #propfirm #fundedtrader #forextrading #backtesting #automatedtrading #aitradingroom
