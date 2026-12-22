@@ -1,0 +1,16 @@
+13,433 strategy tests. Only 54 earned grade A or B. 🧪
+
+Inside our strategy farm (backtest, costs included):
+• 166 trading ideas × 35 markets × 4 timeframes = 13,433 tested cells
+• Every cell graded A (best) to G. Failed ideas stay visible
+• Only 16 cells grade A and 38 grade B, about 0.4%
+• A and B also had to beat random entries in at least 95 of 100 comparisons
+• Viral setups that failed: 15-min range close PF 1.03, liquidity sweep & reclaim 0.88–1.00, inside-bar breakouts 0.87, Asia-range sweep reversal (FX) 0.74
+
+The honest part: a good grade is not a promise. Even grade A cells have drawdowns and losing years, and every number here is a backtest.
+
+Follow for honest strategy tests. Free strategy farm coming soon.
+
+Backtest results. Past performance does not guarantee future results. Not financial advice.
+
+#backtesting #tradingstrategy #algotrading #tradingeducation #quanttrading #forextrading #daytrading #profitfactor #tradingresearch #aitradingroom

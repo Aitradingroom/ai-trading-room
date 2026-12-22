@@ -48,3 +48,7 @@ Topics already used on Instagram, by date and format. Never repeat a topic in th
 | 2026-12-21 | Reel | RESEARCH "5 tests we use to try to break a strategy": costs, both halves, unseen data, test-bug hunt, 276 prop sims → AITR V1–V4 — style: TradeIQ explainer + soft music/SFX | research brief (backtest/simulation) |
 | 2026-12-21 | Story | A/B "which test kills more viral strategies: costs vs unseen data" (reply to story) + answer A scalping PF table + post live / DM ROBOT | research brief (backtest) |
 | 2026-12-21 | Note | Trend brief trends/2026-12-21.md missing. 19 Dec reel + carousel "Failed to publish"; Instagram needs a security step. Mohsen completed the security step; all 21 Dec items then scheduled | ops |
+| 2026-12-22 | Carousel | RESEARCH/farm "13,433 tests, only 54 earned A or B": 166×35×4 cells, 0.4% funnel, beat random 95/100, failed viral setups PF table, CTA follow + farm coming soon — style: TradeIQ dark, yellow keywords | farm facts Dec 2026 (backtest) |
+| 2026-12-22 | Reel | EDUCATION "Your backtest made money. Was it luck?" random-entry test explained (illustrative curves), 95/100 bar, 13,433 → 54 — style: TradeIQ explainer + soft music/SFX; IG audio "Soft Lofi" – Dreamer | farm facts Dec 2026 (backtest) |
+| 2026-12-22 | Story | A/B "13,433 tests: how many A/B? ~2,000 vs ~50" (reply to story) + answer B 16/38/13,379 + post live / follow + farm coming soon | farm facts |
+| 2026-12-22 | Note | Trend brief trends/2026-12-22.md missing; results/bio_link.md missing → "coming soon" CTA. All items scheduled + verified in Planner | ops |

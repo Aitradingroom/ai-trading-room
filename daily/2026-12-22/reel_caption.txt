@@ -1,0 +1,16 @@
+Your backtest made money. Was it luck? 🎲
+
+The random-entry test, explained:
+• Run your rule and note its result (same costs, same exits)
+• Then enter at random times, 100 times
+• If random entries do just as well, the entry rule is not the edge
+• In our strategy farm, grade A/B tests had to beat random in at least 95 of 100 comparisons
+• Result: 13,433 tests, only 54 made grade A or B
+
+Caveat: the chart in the reel is an illustration of the method, not real results. Even A/B tests have drawdowns and losing years.
+
+Follow for honest strategy tests. Free strategy farm coming soon.
+
+Backtest results. Past performance does not guarantee future results. Not financial advice.
+
+#backtesting #tradingeducation #tradingstrategy #algotrading #quanttrading #tradingpsychology #daytrading #forextrading #tradingtips #aitradingroom
