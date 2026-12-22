@@ -28,9 +28,11 @@ New research is posted one topic at a time. Each post has its own folder with a 
 | 17 | [Can a filter cut drawdown? Five popular tricks tested on a 5-market portfolio](strategies/drawdown-control/) | Risk research (write-up only) | MT5 |
 | 18 | [Why "$5k → $3.5M" backtests lie: the compounding trap](docs/compounding-trap/) | Education (write-up only) | — |
 | 19 | [Volume tools on CFD tick volume: four famous rules, zero winners](research/volume-tools/) | Research (failed, write-up only) | MT5 |
+| 20 | [The viral "15-minute range close" on US500: 1,464 trades later](research/range-close-us500/) | Research (failed, write-up only) | — |
 
 ## Coming next
-- Viral claims tested: the "15-minute range close" on US500, inside-bar breakouts and more
+- VWAP + EMA combos: 108 variants, and how many were profitable in both halves of the test
+- Inside-bar breakouts, "never use a stop loss" and other popular claims tested
 - …and more from our research log
 
 ## About
