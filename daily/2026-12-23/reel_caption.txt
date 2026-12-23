@@ -1,0 +1,16 @@
+Viral claim: "the money is made overnight." We backtested it. 🌙
+
+What we tested:
+• The idea: buy at the close, sell at the next open, catch the gap
+• Our backtest 2021–2026, costs included
+• Result: profit factor 1.01 (1.00 = break-even)
+• Why: holding overnight costs a financing fee (swap) every night, and the swap ate the edge
+• Lesson: an edge smaller than its costs is not an edge. Check spread, commission and swap
+
+Caveat: the charts in the reel are illustrations; the 1.01 is a backtest, not a promise of anything.
+
+Follow for honest strategy tests. Free strategy farm coming soon.
+
+Backtest results. Past performance does not guarantee future results. Not financial advice.
+
+#backtesting #tradingstrategy #tradingeducation #algotrading #forextrading #swap #tradingcosts #profitfactor #tradingresearch #aitradingroom

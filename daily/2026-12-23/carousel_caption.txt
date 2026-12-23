@@ -1,0 +1,15 @@
+Same profit. Almost double the drawdown. 📉
+
+Drawdown, explained simply:
+• Drawdown = the drop from your highest point to the lowest point after it
+• Losses need bigger gains to recover: −10% needs +11.1%, −17% needs +20.5%, −50% needs +100% (simple math)
+• Viral claim "never use a stop loss": in our backtest it made no more profit, and max drawdown went from about 10% to about 17%
+• Before trusting any backtest, check max drawdown, costs, both halves of the data, losing years and random entries
+
+The honest part: every strategy has drawdowns and losing periods. The chart on slide 2 is an illustration, and the stop-loss numbers are a backtest.
+
+Follow for honest strategy tests. Free strategy farm coming soon.
+
+Backtest results. Past performance does not guarantee future results. Not financial advice.
+
+#drawdown #riskmanagement #stoploss #tradingeducation #backtesting #tradingstrategy #forextrading #daytrading #tradingtips #aitradingroom
