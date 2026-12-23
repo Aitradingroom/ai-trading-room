@@ -29,9 +29,10 @@ New research is posted one topic at a time. Each post has its own folder with a 
 | 18 | [Why "$5k → $3.5M" backtests lie: the compounding trap](docs/compounding-trap/) | Education (write-up only) | — |
 | 19 | [Volume tools on CFD tick volume: four famous rules, zero winners](research/volume-tools/) | Research (failed, write-up only) | MT5 |
 | 20 | [The viral "15-minute range close" on US500: 1,464 trades later](research/range-close-us500/) | Research (failed, write-up only) | — |
+| 21 | [VWAP + EMA combos: 108 variants, none profitable in both halves](research/vwap-ema-combos/) | Research (failed, write-up only) | — |
 
 ## Coming next
-- VWAP + EMA combos: 108 variants, and how many were profitable in both halves of the test
+- Asia-range sweep reversal on forex: does fading the sweep pay?
 - Inside-bar breakouts, "never use a stop loss" and other popular claims tested
 - …and more from our research log
 
