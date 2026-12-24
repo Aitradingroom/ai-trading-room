@@ -1,0 +1,16 @@
+Viral claim: "trade the sweep & reclaim." We tried every filter. 🔍
+
+What we found:
+• The idea: price grabs the stops above an old high (or below an old low), snaps back, and you trade the reversal. Also sold as "Quasimodo" or "liquidity grab"
+• Our backtest 2021–2026, costs included: profit factor 0.88–1.00 with any filter we added
+• 1.00 = break-even. At 0.88, every $1.00 lost earned back only $0.88
+• Filters changed which trades were taken, not the result
+• It is one of 13,433 tested cells in our strategy farm: only 16 earned grade A and 38 grade B
+
+The honest part: the chart on slide 2 is an illustration, and all numbers are backtests. A backtest is not a promise of anything.
+
+Follow for honest strategy tests. Free strategy farm coming soon.
+
+Backtest results. Past performance does not guarantee future results. Not financial advice.
+
+#backtesting #tradingstrategy #liquiditysweep #quasimodo #smartmoneyconcepts #forextrading #tradingresearch #profitfactor #tradingeducation #aitradingroom

@@ -1,0 +1,15 @@
+Win 70% of your trades and still lose money? Profit factor explained. 📊
+
+• Profit factor = money won ÷ money lost. 1.00 = break-even
+• Example: 7 wins of $100 and 3 losses of $300 → 70% win rate, but 700 ÷ 900 = 0.78. It loses
+• Viral setups in our backtest 2021–2026: inside-bar 0.87, sweep & reclaim 0.88–1.00, 15-min range close 1.03
+• Famous scalping setups were about 1.0 before costs, and all lost after costs
+• Always ask: profit factor after costs?
+
+Caveat: the $ examples and the chart are illustrations; the setup numbers are backtests, not promises.
+
+Follow for honest strategy tests. Free strategy farm coming soon.
+
+Backtest results. Past performance does not guarantee future results. Not financial advice.
+
+#profitfactor #tradingeducation #backtesting #winrate #tradingstrategy #algotrading #forextrading #daytrading #tradingtips #aitradingroom
