@@ -30,10 +30,11 @@ New research is posted one topic at a time. Each post has its own folder with a 
 | 19 | [Volume tools on CFD tick volume: four famous rules, zero winners](research/volume-tools/) | Research (failed, write-up only) | MT5 |
 | 20 | [The viral "15-minute range close" on US500: 1,464 trades later](research/range-close-us500/) | Research (failed, write-up only) | — |
 | 21 | [VWAP + EMA combos: 108 variants, none profitable in both halves](research/vwap-ema-combos/) | Research (failed, write-up only) | — |
+| 22 | [Fading the Asia-range sweep on forex: PF 0.74](research/asia-sweep-fx/) | Research (failed, write-up only) | — |
 
 ## Coming next
-- Asia-range sweep reversal on forex: does fading the sweep pay?
-- Inside-bar breakouts, "never use a stop loss" and other popular claims tested
+- Inside-bar breakouts: does the quiet candle lead to a real move?
+- "Never use a stop loss" and other popular claims tested
 - …and more from our research log
 
 ## About
