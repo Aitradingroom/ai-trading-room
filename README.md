@@ -31,10 +31,11 @@ New research is posted one topic at a time. Each post has its own folder with a 
 | 20 | [The viral "15-minute range close" on US500: 1,464 trades later](research/range-close-us500/) | Research (failed, write-up only) | — |
 | 21 | [VWAP + EMA combos: 108 variants, none profitable in both halves](research/vwap-ema-combos/) | Research (failed, write-up only) | — |
 | 22 | [Fading the Asia-range sweep on forex: PF 0.74](research/asia-sweep-fx/) | Research (failed, write-up only) | — |
+| 23 | [Inside-bar breakouts: the quiet candle that didn't pay (PF 0.87)](research/inside-bar-breakouts/) | Research (failed, write-up only) | — |
 
 ## Coming next
-- Inside-bar breakouts: does the quiet candle lead to a real move?
-- "Never use a stop loss" and other popular claims tested
+- "Never use a stop loss": the same trades, with and without a stop
+- Martingale "10 bullets" on a $100 account: how often does it blow up?
 - …and more from our research log
 
 ## About
