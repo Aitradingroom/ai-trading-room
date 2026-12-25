@@ -1,0 +1,16 @@
+How to check a trading rule candle by candle (and why the viral inside-bar breakout failed the test). 🔍
+
+4 steps:
+• Define it exactly: an inside bar sits completely inside the candle before it (lower high and higher low)
+• Write the rule down: entry, stop, exit, markets and hours. If two traders can read it differently, it is an opinion, not a rule
+• Count every case, not the best screenshots: winners and losers
+• Add costs and read the result: inside-bar breakouts in our backtest 2021–2026, costs included, had a profit factor of 0.87. Every $1.00 lost earned back only $0.87
+• Then check more: does it hold in both halves of the data? How deep is the drawdown?
+
+The honest part: the charts are illustrations, and the 0.87 is a backtest, not a promise of anything.
+
+Follow for honest strategy tests. Free strategy farm coming soon.
+
+Backtest results. Past performance does not guarantee future results. Not financial advice.
+
+#insidebar #backtesting #tradingeducation #tradingstrategy #priceaction #profitfactor #forextrading #tradingrules #tradingresearch #aitradingroom

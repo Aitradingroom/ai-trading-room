@@ -1,0 +1,15 @@
+108 versions of the viral VWAP + EMA combo. How many worked? 📉
+
+• The claim: VWAP shows who is in control, the EMA shows the trend. When both agree, you enter
+• Our test: 108 variants, backtest 2021–2026, costs included
+• The pass mark: a profit in BOTH halves of the test period. A low bar
+• The result: 0 of 108 passed
+• Our explanation: both tools are averages of the same price, so when they agree it is often one signal shown twice. A filter cannot create an edge
+
+Caveat: we tested 108 variants, not every possible one, on CFD data. "Not profitable in both halves" does not mean every variant lost money overall. The chart is an illustration.
+
+Follow for honest strategy tests. Free strategy farm coming soon.
+
+Backtest results. Past performance does not guarantee future results. Not financial advice.
+
+#vwap #ema #backtesting #tradingstrategy #daytrading #algotrading #tradingresearch #forextrading #tradingeducation #aitradingroom
