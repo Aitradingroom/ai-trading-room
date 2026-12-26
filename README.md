@@ -32,10 +32,11 @@ New research is posted one topic at a time. Each post has its own folder with a 
 | 21 | [VWAP + EMA combos: 108 variants, none profitable in both halves](research/vwap-ema-combos/) | Research (failed, write-up only) | — |
 | 22 | [Fading the Asia-range sweep on forex: PF 0.74](research/asia-sweep-fx/) | Research (failed, write-up only) | — |
 | 23 | [Inside-bar breakouts: the quiet candle that didn't pay (PF 0.87)](research/inside-bar-breakouts/) | Research (failed, write-up only) | — |
+| 24 | ["Never use a stop loss": the same trades, with and without a stop](research/no-stop-loss/) | Risk research (write-up only) | — |
 
 ## Coming next
-- "Never use a stop loss": the same trades, with and without a stop
 - Martingale "10 bullets" on a $100 account: how often does it blow up?
+- The overnight-hold effect: what is left after swap?
 - …and more from our research log
 
 ## About
