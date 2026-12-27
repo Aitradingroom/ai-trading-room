@@ -33,10 +33,11 @@ New research is posted one topic at a time. Each post has its own folder with a 
 | 22 | [Fading the Asia-range sweep on forex: PF 0.74](research/asia-sweep-fx/) | Research (failed, write-up only) | — |
 | 23 | [Inside-bar breakouts: the quiet candle that didn't pay (PF 0.87)](research/inside-bar-breakouts/) | Research (failed, write-up only) | — |
 | 24 | ["Never use a stop loss": the same trades, with and without a stop](research/no-stop-loss/) | Risk research (write-up only) | — |
+| 25 | [Martingale "10 bullets" on $100: 47 hits, 146 blow-ups](research/martingale-10-bullets/) | Risk research (failed, write-up only) | — |
 
 ## Coming next
-- Martingale "10 bullets" on a $100 account: how often does it blow up?
 - The overnight-hold effect: what is left after swap?
+- The turn-of-month effect: PF 1.38, but how much money is that?
 - …and more from our research log
 
 ## About
