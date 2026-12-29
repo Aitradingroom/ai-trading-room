@@ -35,10 +35,11 @@ New research is posted one topic at a time. Each post has its own folder with a 
 | 24 | ["Never use a stop loss": the same trades, with and without a stop](research/no-stop-loss/) | Risk research (write-up only) | — |
 | 25 | [Martingale "10 bullets" on $100: 47 hits, 146 blow-ups](research/martingale-10-bullets/) | Risk research (failed, write-up only) | — |
 | 26 | [The overnight-hold effect: PF 1.01, then swap took it](research/overnight-hold/) | Research (failed, write-up only) | — |
+| 27 | [The turn-of-month effect: PF 1.38, but only $4,647 in six years](research/turn-of-month/) | Research (positive but small, write-up only) | — |
 
 ## Coming next
-- The turn-of-month effect: PF 1.38, but how much money is that?
 - Famous scalping setups on 1- and 5-minute charts: what costs do to them
+- Gold Parabolic SAR and the "92% prop pass" claim
 - …and more from our research log
 
 ## About
