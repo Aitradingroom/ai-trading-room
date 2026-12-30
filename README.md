@@ -36,10 +36,11 @@ New research is posted one topic at a time. Each post has its own folder with a 
 | 25 | [Martingale "10 bullets" on $100: 47 hits, 146 blow-ups](research/martingale-10-bullets/) | Risk research (failed, write-up only) | — |
 | 26 | [The overnight-hold effect: PF 1.01, then swap took it](research/overnight-hold/) | Research (failed, write-up only) | — |
 | 27 | [The turn-of-month effect: PF 1.38, but only $4,647 in six years](research/turn-of-month/) | Research (positive but small, write-up only) | — |
+| 28 | [Four famous scalping setups on 1- and 5-minute charts: all lost after costs](research/scalping-setups/) | Research (failed, write-up only) | — |
 
 ## Coming next
-- Famous scalping setups on 1- and 5-minute charts: what costs do to them
 - Gold Parabolic SAR and the "92% prop pass" claim
+- Liquidity sweeps of swing, daily and weekly levels: does the reclaim pay?
 - …and more from our research log
 
 ## About
