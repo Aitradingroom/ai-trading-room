@@ -15,7 +15,7 @@ The portfolio:
 - **London session:** GER40 (DAX), GBPJPY, EURJPY
 - **New York session:** US500, NAS100
 
-The method and settings are the ones from posts #11 and #13. They are part of our paid robots, so we don't publish the code, rules or parameters here — only the results.
+The method and settings are the ones from posts #11 and #13. They are part of our private robots, so we don't publish the code, rules or parameters here — only the results.
 
 ## How it was tested
 - MetaTrader 5 Strategy Tester on broker demo data (Alpari-MT5-Demo feed), M5 chart, "1 minute OHLC" modelling with the broker spread.
