@@ -1,12 +1,29 @@
-# AI Trading Room
+# AI Trading Room: honest backtests of famous trading strategies
 
-Open trading research built with AI. Every idea is coded, backtested on real broker data and published here with the honest result, **including the ones that failed.**
+[![621 good backtests from 2020 to 2026 were run on older prices back to 2005; 404 still made money](assets/backtests-that-survived.png)](research/do-good-backtests-survive/)
 
-New research is posted one topic at a time. Each post has its own folder with a plain-language write-up and the result — plus the code for strategies that are not part of our robots or the MAP system.
+We code trading ideas, test them on real price data with costs, and publish the result here, **including the ones that failed.**
+
+| Start here | What you get |
+|---|---|
+| 🎲 [**Luck Check**](tools/luck-check/) | Free Python tool: could your backtest be luck? No installs |
+| 📈 [**SMC Minimal v2**](indicators/smc-minimal-v2/) | Free TradingView indicator with open Pine Script code |
+| 🔬 [**Do good backtests survive?**](research/do-good-backtests-survive/) | 621 profitable backtests, sent back to 2005 |
+| 🌱 [**The Greenhouse**](https://www.aitradingroomlab.com) | Our website: 540 strategies with grades, from 38,577 tests |
+
+### Try the luck check in one minute
+```bash
+git clone https://github.com/Aitradingroom/ai-trading-room
+cd ai-trading-room/tools/luck-check
+python luck_check.py example_coin_flips.csv --tries 200
+```
+The example is pure coin flipping: the best of 200 random "strategies". It has a profit factor of 1.48 and looks great until you count the 200 tries.
 
 > **Disclaimer:** Research and education only, not financial advice. Nothing here is a signal service. Backtests are not live results. Past performance does not guarantee future results, and trading leveraged products can lose more than you deposit.
 
-## Posts
+## All posts
+Each post has its own folder with a plain-language write-up. Code is included where the strategy is not part of our own robots or the MAP system.
+
 | # | Topic | Type | Platform |
 |---|---|---|---|
 | 1 | [SMC Minimal v2: strict market structure, session lines and daily volume profile](indicators/smc-minimal-v2/) | Free indicator | TradingView |
@@ -37,6 +54,8 @@ New research is posted one topic at a time. Each post has its own folder with a 
 | 26 | [The overnight-hold effect: PF 1.01, then swap took it](research/overnight-hold/) | Research (failed, write-up only) | — |
 | 27 | [The turn-of-month effect: PF 1.38, but only $4,647 in six years](research/turn-of-month/) | Research (positive but small, write-up only) | — |
 | 28 | [Four famous scalping setups on 1- and 5-minute charts: all lost after costs](research/scalping-setups/) | Research (failed, write-up only) | — |
+| 29 | [Do good backtests survive? 621 of them, sent back to 2005](research/do-good-backtests-survive/) | Research (404 of 621 still profitable) | — |
+| 30 | [Luck Check: could your backtest be luck?](tools/luck-check/) | Free tool | Python |
 
 ## Coming next
 - Gold Parabolic SAR and the "92% prop pass" claim
@@ -44,6 +63,8 @@ New research is posted one topic at a time. Each post has its own folder with a 
 - …and more from our research log
 
 ## About
-AI Trading Room Lab, our educational platform: https://aitradingroomlab.com
+AI Trading Room Lab, our educational platform: https://www.aitradingroomlab.com
+
+Found a mistake, or want an idea tested? [Open an issue](https://github.com/Aitradingroom/ai-trading-room/issues). If this saved you from a bad strategy, a ⭐ helps others find it.
 
 AI Trading Room — research by Mohsen, coded and tested with Claude (Anthropic). Code is released under the MIT License (see `LICENSE`).
