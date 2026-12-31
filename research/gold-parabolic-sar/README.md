@@ -9,7 +9,7 @@
 ## The hook
 "92% pass rate" is a clever number. It doesn't promise you profit, so it sounds modest. It promises the thing many traders want most: a funded account.
 
-We tested the claim on gold and it failed. We kept only that verdict from the test, not a detailed results table, so we won't give you a pass rate or a profit factor of our own. What we can do is show you how to check a claim like this yourself. That works for any strategy, not only this one.
+We tested the claim on gold and it failed. This post gives the verdict only, without a pass rate or a profit factor of our own. What we can do is show you how to check a claim like this yourself. That works for any strategy, not only this one.
 
 ## The idea in plain words
 The **Parabolic SAR** was published by J. Welles Wilder in 1978. SAR stands for "stop and reverse". It draws dots on the chart:
@@ -75,7 +75,7 @@ These are general warnings. We are not saying that this particular claim was mad
 4. **Missing rules.** Leave out the daily loss limit, the second phase or the spread, and the pass rate goes up.
 
 ## Caveats
-- We report the verdict only. The pass rate we measured, profit factor, trade count, drawdown, timeframe and settings are not part of this write-up. That makes this post weaker evidence than our posts with full numbers.
+- We report the verdict only. The pass rate, profit factor, trade count, drawdown, timeframe and settings are not part of this write-up. That makes this post weaker evidence than our posts with full numbers.
 - This is our version of the idea. Other settings, timeframes or filters could behave differently. That has to be shown, not assumed.
 - The tables use a simple model with equal wins and losses and independent trades. Real trades come in different sizes and in streaks.
 - Prop-firm rules differ. Use your own firm's numbers.
