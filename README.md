@@ -57,10 +57,11 @@ Each post has its own folder with a plain-language write-up. Code is included wh
 | 29 | [Do good backtests survive? 621 of them, sent back to 2005](research/do-good-backtests-survive/) | Research (404 of 621 still profitable) | — |
 | 30 | [Luck Check: could your backtest be luck?](tools/luck-check/) | Free tool | Python |
 | 31 | [Gold Parabolic SAR and the "92% prop pass" claim: failed](research/gold-parabolic-sar/) | Research (failed, write-up only) | — |
+| 32 | [Liquidity sweeps and Quasimodo: does the reclaim pay?](research/liquidity-sweeps/) | Research (failed, write-up only) | — |
 
 ## Coming next
-- Liquidity sweeps of swing, daily and weekly levels: does the reclaim pay?
 - Fading the high and low of big-volume candles
+- Z-score mean reversion: does a stretched price come back?
 - …and more from our research log
 
 ## About
