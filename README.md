@@ -58,10 +58,11 @@ Each post has its own folder with a plain-language write-up. Code is included wh
 | 30 | [Luck Check: could your backtest be luck?](tools/luck-check/) | Free tool | Python |
 | 31 | [Gold Parabolic SAR and the "92% prop pass" claim: failed](research/gold-parabolic-sar/) | Research (failed, write-up only) | — |
 | 32 | [Liquidity sweeps and Quasimodo: does the reclaim pay?](research/liquidity-sweeps/) | Research (failed, write-up only) | — |
+| 33 | [Fading the high and low of big-volume candles: PF 0.5–0.96](research/big-volume-candle-fade/) | Research (failed, write-up only) | — |
 
 ## Coming next
-- Fading the high and low of big-volume candles
 - Z-score mean reversion: does a stretched price come back?
+- Rising and falling three methods: does the classic candle pattern pay?
 - …and more from our research log
 
 ## About
